@@ -38,7 +38,7 @@ $p = Start-Process -FilePath dist\PDFUnlocker.exe -ArgumentList '--self-test' -W
 $p.ExitCode
 ```
 
-- 版本號檢查：`$py tools\check_version.py`（四處一致）／`$py tools\check_version.py v1.0.4`（連 tag 比）
+- 版本號檢查：`$py tools\check_version.py`（四處一致）／`$py tools\check_version.py v1.0.5`（連 tag 比）
 - 簽章：`powershell -ExecutionPolicy Bypass -File sign.ps1`——**用預設的 `-Target content`**，
   這個專案沒有安裝檔（`$InstallerGlob = ''`），下 `-Target installer` 會直接 throw。
   打包 → 簽一次就結束，沒有 FetchWeave 那種兩段式順序。
