@@ -182,7 +182,7 @@ GUI 流程上是**先驗密碼再問存到哪**——密碼錯的話不該讓使
 
 ## 遷移狀態（不要當成待辦重做）
 
-- **PyPDF2 → pypdf 已經完成**（2026-07）。`requirements.txt` 是 `pypdf==6.16.0`，
+- **PyPDF2 → pypdf 已經完成**（2026-07）。`requirements.txt` 是 `pypdf==7.4.2`（2026-12-29 從 6.16.0 升上來，修掉 Dependabot 的 pypdf 警示），
   加密後端從 pycryptodome 換成 `cryptography==50.0.0`，`Crypto.*` 確認 0 筆。
   動機是安全維護管道：PDF 解析器在處理不受信任的輸入，PyPDF2 3.0.1 是終版、
   之後發現的解析漏洞不會有修補。**不要再把它寫成待辦。**
